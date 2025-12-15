@@ -1,0 +1,118 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:"Inter","Segoe UI",sans-serif;
+  }
+  
+  body{
+    color:#111827;
+    line-height:1.7;
+  }
+  
+  /* NAVBAR */
+  .navbar{
+    display:flex;
+    justify-content:space-between;
+    padding:20px 10%;
+    background:#fff;
+    position:sticky;
+    top:0;
+    box-shadow:0 4px 20px rgba(0,0,0,.05);
+  }
+  
+  nav a{
+    margin-left:20px;
+    text-decoration:none;
+    color:#111;
+  }
+  
+  .cta-nav{
+    padding:6px 14px;
+    border:1px solid #2563eb;
+    border-radius:20px;
+  }
+  
+  /* HERO */
+  .hero{
+    padding:120px 10%;
+    background:#f9fafb;
+  }
+  
+  .hero h1{
+    font-size:42px;
+    margin-bottom:20px;
+  }
+  
+  .hero button{
+    padding:14px 30px;
+    border:none;
+    background:#2563eb;
+    color:#fff;
+    border-radius:8px;
+  }
+  
+  /* SECTION */
+  section{
+    padding:80px 10%;
+  }
+  
+  h2{
+    font-size:32px;
+    margin-bottom:20px;
+  }
+  
+  /* GRID */
+  .grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:20px;
+  }
+  
+  /* CARD */
+  .card,.project{
+    background:#fff;
+    padding:30px;
+    border-radius:14px;
+    box-shadow:0 12px 30px rgba(0,0,0,.08);
+  }
+  
+  /* CONTACT */
+  .contact{
+    background:#111827;
+    color:#fff;
+    text-align:center;
+  }
+  
+  .contact button{
+    background:#2563eb;
+    margin-top:20px;
+  }
+  
+  /* FOOTER */
+  footer{
+    text-align:center;
+    padding:20px;
+    background:#000;
+    color:#fff;
+  }
+  
+  /* ANIMATION */
+  .scroll-anim{
+    opacity:0;
+    transform:translateY(40px);
+    transition:.8s;
+  }
+  
+  .scroll-anim.show{
+    opacity:1;
+    transform:none;
+  }
+  
+  /* MOBILE */
+  @media(max-width:768px){
+    .hero h1{
+      font-size:30px;
+    }
+  }
+  
