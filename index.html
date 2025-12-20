@@ -2,72 +2,144 @@
 <html lang="id">
 <head>
   <meta charset="UTF-8">
+  <title>Nexa Digital — Solusi Website Modern</title>
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Portofolio Profesional</title>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-<header class="navbar">
-  <div class="logo">Theodorus</div>
+<!-- NAV -->
+<header class="nav">
+  <div class="brand">NEXA</div>
   <nav>
+    <a href="#home">Home</a>
     <a href="#about">Tentang</a>
-    <a href="#skills">Keahlian</a>
-    <a href="https://theodorus02.github.io/website-jualan/">Proyek</a>
-    <a href="#contact" class="cta-nav">Kontak</a>
+    <a href="#features">Fitur</a>
+    <a href="#work">Karya</a>
+    <a href="#contact" class="cta">Konsultasi</a>
   </nav>
+  <button id="themeToggle" class="theme-btn">🌙</button>
+
 </header>
 
-<section class="hero scroll-anim">
-  <h1>Web Developer & Digital Solution</h1>
-  <p>Membantu bisnis tampil profesional melalui website modern & efektif.</p>
-  <button onclick="wa()">Hubungi Saya</button>
+<!-- HERO -->
+<section class="hero" id="home">
+  <h1 class="reveal">Website yang Membuat Bisnis Terlihat Serius</h1>
+  <p class="reveal delay">Desain modern, cepat, dan dibuat untuk konversi tinggi</p>
+  <button class="btn reveal delay2">Mulai Sekarang</button>
 </section>
 
-<section id="about" class="scroll-anim">
-  <h2>Tentang Saya</h2>
-  <p>
-    Saya adalah web developer yang fokus membangun website profesional,
-    cepat, dan mobile-friendly untuk UMKM maupun perusahaan.
+<!-- ABOUT -->
+<section class="section" id="about">
+  <h2 class="reveal">Tentang Nexa</h2>
+  <p class="reveal delay">
+    Kami membangun website dengan pendekatan desain futuristik,
+    performa tinggi, dan pengalaman pengguna yang kuat.
   </p>
 </section>
 
-<section id="skills" class="scroll-anim">
-  <h2>Keahlian</h2>
+<!-- FEATURES -->
+<section class="section dark" id="features">
+  <h2 class="reveal">Fitur Unggulan</h2>
   <div class="grid">
-    <div class="card">HTML, CSS, JavaScript</div>
-    <div class="card">Website Company Profile</div>
-    <div class="card">Landing Page</div>
-    <div class="card">GitHub Pages</div>
+    <div class="card reveal">⚡ Loading Cepat</div>
+    <div class="card reveal delay">📱 Mobile Friendly</div>
+    <div class="card reveal delay2">🎨 Desain Eksklusif</div>
+    <div class="card reveal delay3">💬 WhatsApp Otomatis</div>
   </div>
 </section>
 
-<section id="projects" class="scroll-anim">
-  <h2>Portofolio</h2>
-  <div class="grid">
-    <div class="project">
-      <h3>Website Company Profile</h3>
-      <p>Desain profesional untuk perusahaan.</p>
+<!-- WORK -->
+<section class="section" id="pricing">
+    <h2 class="reveal">Paket Layanan</h2>
+  
+    <div class="pricing-grid">
+  
+      <!-- UMKM -->
+      <div class="pricing-card reveal">
+        <span class="badge">UMKM</span>
+        <h3>Website UMKM</h3>
+        <p>Solusi website cepat & sederhana untuk usaha kecil</p>
+        <h4>Rp 750.000</h4>
+  
+        <ul>
+          <li>✔ 1 Halaman</li>
+          <li>✔ Mobile Friendly</li>
+          <li>✔ Tombol WhatsApp</li>
+          <li>✔ Siap Online</li>
+        </ul>
+  
+        <div class="btn-group">
+          <a href="https://wa.me/6281377033153?text=Halo,saya+tertarik+paket+UMKM"
+             class="btn">Pesan</a>
+          <a href="https://theodorus02.github.io/UMKM/"
+             target="_blank"
+             class="btn outline">Demo</a>
+        </div>
+      </div>
+  
+      <!-- BISNIS -->
+      <div class="pricing-card highlight reveal delay">
+        <span class="badge gold">BISNIS</span>
+        <h3>Website Bisnis</h3>
+        <p>Website profesional untuk branding perusahaan</p>
+        <h4>Rp 1.500.000</h4>
+  
+        <ul>
+          <li>✔ Hingga 5 Halaman</li>
+          <li>✔ Desain Eksklusif</li>
+          <li>✔ Form Kontak</li>
+          <li>✔ SEO Dasar</li>
+        </ul>
+  
+        <div class="btn-group">
+          <a href="https://wa.me/6281377033153?text=Halo,saya+tertarik+paket+Bisnis"
+             class="btn">Pesan</a>
+          <a href="https://theodorus02.github.io/bisnis-demo/"
+             target="_blank"
+             class="btn outline">Demo</a>
+        </div>
+      </div>
+  
+      <!-- PREMIUM -->
+      <div class="pricing-card reveal delay2">
+        <span class="badge premium">PREMIUM</span>
+        <h3>Landing Page Premium</h3>
+        <p>Landing page animatif dengan konversi tinggi</p>
+        <h4>Rp 3.000.000</h4>
+  
+        <ul>
+          <li>✔ Animasi Interaktif</li>
+          <li>✔ Page Transition</li>
+          <li>✔ Optimasi Konversi</li>
+          <li>✔ Support 1 Bulan</li>
+        </ul>
+  
+        <div class="btn-group">
+          <a href="https://wa.me/6281377033153?text=Halo,saya+tertarik+paket+Premium"
+             class="btn">Pesan</a>
+          <a href="https://theodorus02.github.io/premium-demo/"
+             target="_blank"
+             class="btn outline">Demo</a>
+        </div>
+      </div>
+  
     </div>
-    <div class="project">
-      <h3>Landing Page Produk</h3>
-      <p>Fokus konversi & penjualan.</p>
-    </div>
-    <div class="project">
-      <h3>Website UMKM</h3>
-      <p>Ringan & mudah diakses.</p>
-    </div>
-  </div>
-</section>
+  </section>
+  
+  
 
-<section id="contact" class="contact scroll-anim">
-  <h2>Siap Bekerja Sama?</h2>
-  <p>Hubungi saya untuk diskusi kebutuhan website Anda.</p>
-  <button onclick="wa()">Chat WhatsApp</button>
+<!-- CTA -->
+<section class="cta-section" id="contact">
+  <h2 class="reveal">Siap Naik Kelas?</h2>
+  <p class="reveal delay">Diskusikan kebutuhan website Anda hari ini</p>
+  <a href="https://wa.me/6281377033153" class="btn reveal delay2">
+    Chat WhatsApp
+  </a>
 </section>
 
 <footer>
-  © 2025 Theodorus • Portfolio
+  © 2025 Nexa Digital • Modern Web Solution
 </footer>
 
 <script src="script.js"></script>
